@@ -1,0 +1,6 @@
+#Declaração de variáveis
+numero1 = 20
+numero2 = 10
+#Resultado
+resultado = numero1 * numero2
+print("A Multiplicacao de", numero1,"X", numero2,"e igual a =", resultado)
